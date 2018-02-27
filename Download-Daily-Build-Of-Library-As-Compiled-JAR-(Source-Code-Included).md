@@ -1,4 +1,4 @@
-This library will be compiled into an executable JAR file daily at aprox 9:00 PM EST.
+This library will be compiled into an executable JAR file included all source files daily at aprox 9:00 PM EST.
 
 Please check the file creation date to confirm the JAR you have downloaded is the latest.
 
