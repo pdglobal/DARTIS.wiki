@@ -8,6 +8,8 @@ Please check the file creation date to confirm the JAR you have downloaded is th
 
 Download here: [https://static.pdglobal.net/?sid=files_go&ID=DARTIS](https://static.pdglobal.net/?sid=files_go&ID=DARTIS)
 
+Note: The nightly build will only be updated if changes to the master branch have occurred since the last nightly build.
+
 
 ***
 
