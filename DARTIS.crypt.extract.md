@@ -1,5 +1,7 @@
 Usage:
 
+> byte[] returnData = DARTIS.crypt.extract(String[] encryptedData, String[] keyFileBlueprint)
+
 `
 String[] key = construct.load(keys.generate());
 String encryptedData = DARTIS.crypt.inject("Hello World".getBytes(), key);
