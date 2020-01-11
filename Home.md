@@ -6,7 +6,7 @@ This library will be compiled into an executable JAR file included all source fi
 
 Please check the file creation date to confirm the JAR you have downloaded is the latest.
 
-Download here: [https://static.pdglobal.net/?sid=files_go&ID=DARTIS](https://static.pdglobal.net/?sid=files_go&ID=DARTIS)
+Download here: [https://static.pdglobal.app/?sid=files_go&ID=DARTIS](https://static.pdglobal.net/?sid=files_go&ID=DARTIS)
 
 Note: The nightly build will only be updated if changes to the master branch have occurred since the last nightly build.
 
