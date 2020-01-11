@@ -1,3 +1,5 @@
+# DARTIS | https://pdglobal.app |
+Dimensions And Relative Time Information System
 
 ***
 
@@ -18,3 +20,6 @@ See our website repository index to find DARTIS Libraries written in other progr
 
 
 ***
+
+
+Copyright © 2014-2020 Progressive Dynamics Global Ltd. Co.
