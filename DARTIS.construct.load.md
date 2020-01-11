@@ -1,19 +1,29 @@
 Usage:
 
+> `
+String[] key = DARTIS.construct.load(String keyFileBlueprint);
 `
-String[] key = DARTIS.construct.load(keys.generate());
-`
+
+***
 
 Demo:
 
+> `
+String[] key = construct.load(keys.generate()); //generate a key file blueprint to use and load it into memory
 `
-String keyRaw = keys.generate(); // generate a key file blueprint string
+> 
+> `
+String encryptedData = DARTIS.crypt.inject("Some text".getBytes(), key); // turn "Some text" to binary data and encrypt it with the loaded key file blueprint
 `
-
+> 
+> `
+byte[] decryptedData = DARTIS.crypt.extract(encryptedData, key); // turn the encrypted data back to binary using the loaded key file blueprint
+ `
+>
+>`
+String text = new String(decryptedData); //Convert the binary data back to a string (this will return "Some text")
 `
-String[] key = construct.load(keyRaw); // load the key into memory for use
-`
-
-`
-System.out.println(new String(DARTIS.crypt.extract(DARTIS.crypt.inject("Some text".getBytes(), key), key))); // Encrypt some text by converting it to a byte array then decrypting it, converting it back to a string, and displaying the string.
+>
+>`
+System.out.println(text); // print out the text ("Some text")
 `
