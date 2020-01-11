@@ -1,6 +1,3 @@
-# How to add DARTIS to your Java project
-
-
 ***
 
 
