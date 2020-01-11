@@ -2,6 +2,8 @@ Usage:
 
 > String[] returnData = DARTIS.crypt.extract(byte[] rawInputData, String[] keyFileBlueprint)
 
+***
+
 >`
 String[] key = construct.load(keys.generate());
 `
