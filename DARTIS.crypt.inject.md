@@ -2,7 +2,7 @@ Usage:
 
 `
 String[] key = construct.load(keys.generate());
-DARTIS.crypt.inject("Some text".toBytes(), key);
+DARTIS.crypt.inject("Some text".getBytes(), key);
 `
 
 Demo:
